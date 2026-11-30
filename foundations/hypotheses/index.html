@@ -1,0 +1,35 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#20283e"><meta name="description" content="Choose signs for the null and alternative hypotheses and check them on a number line."><title>Writing H₀ and H₁ · ECON 3334</title><link rel="icon" href="../../favicon.svg"><link rel="stylesheet" href="../../study/site.css"></head><body data-module=""><a class="skip" href="#main">Skip to content</a><header class="sitebar"><div class="wrap bar"><a class="brand" href="../../index.html"><img src="../../favicon.svg" width="31" height="31" alt="">ECON 3334</a><nav aria-label="Course navigation"><a href="../index.html">Foundations</a><a href="../../tutorials/index.html">Tutorial</a><a href="../../quizzes/index.html">Quiz reviews</a></nav></div></header><main id="main">
+    <section class="lesson-head"><div class="wrap">
+      <div class="eyebrow"><a href="../../index.html">Course home</a><span>/</span><a href="../index.html">Foundations</a></div>
+      <h1>Writing H₀ and H₁</h1><p>Turn a research question into two claims. Use a number line to check the signs and decide where the benchmark belongs.</p>
+    </div></section>
+    <div class="wrap study-grid"><aside class="rail"><nav aria-label="On this page">
+      <a href="#claims">Write the claims</a><a href="#sign-lab">Try the signs</a><a href="#pairs">Look up a sign pair</a><a href="#practice">Check your understanding</a>
+    </nav></aside><article class="work-area hypothesis-page">
+      <section id="claims"><h2>Start with the research question</h2>
+      <p>A council wants evidence that a bus route saves <strong>more than 5 minutes</strong> on average. Let μ be the population mean saving. “More than 5” is the claim the council wants evidence for, so write <strong>H₁: μ &gt; 5</strong>. The null covers savings of 5 minutes or less, so <strong>H₀: μ ≤ 5</strong>. A saving of exactly 5 belongs to H₀.</p>
+      <p>Use the population quantity in the hypotheses. The sample mean is the evidence you will use to test them. Choose the direction before you look at the sample.</p></section>
+      <section id="sign-lab"><h2>Try the signs</h2><p>Choose a question and a sign for each hypothesis. Read the two rows at a value below the benchmark, exactly at it, and above it. Each possible value should belong to exactly one row.</p>
+      <div id="sign-explorer" class="study-figure"></div><noscript>Enable JavaScript to try the number line. The sign pairs and the worked example below can be read without it.</noscript></section>
+      <section id="pairs"><h2>Which signs go together?</h2>
+      <p>Read the alternative in words first. With benchmark <em>c</em> and population parameter θ, these are the three usual tests in this course.</p>
+      <div class="tblwrap"><table><thead><tr><th scope="col">Question</th><th scope="col">H₀</th><th scope="col">H₁</th><th scope="col">Test</th></tr></thead><tbody>
+      <tr><td>Different from c?</td><td>θ = c</td><td>θ ≠ c</td><td>Two-sided</td></tr>
+      <tr><td>Greater than c?</td><td>θ ≤ c</td><td>θ &gt; c</td><td>Right-tailed</td></tr>
+      <tr><td>Less than c?</td><td>θ ≥ c</td><td>θ &lt; c</td><td>Left-tailed</td></tr></tbody></table></div>
+      <p>For the usual one-sided mean or slope test, the p-value is calculated at the boundary θ = c. This is why a worked calculation may show H₀: θ = c even when the full directional null includes an entire side of the number line.</p>
+      <details><summary>What if the null is already written with &lt; or &gt;?</summary>
+      <p>To find a logical complement, reverse the direction and give equality to the side that lacks it. If H₀ is θ &lt; c, its complement is θ ≥ c. If H₀ is θ &gt; c, its complement is θ ≤ c. For example, “less than 5” leaves “5 or more.” These are logical pairs. For the usual directional tests above, put equality in H₀.</p></details></section>
+      <section id="practice"><h2>Check your understanding</h2>
+      <p>An economist defines β as the change in electricity use after a price rise, measured in kWh. She wants evidence that use <strong>falls</strong>. Which hypotheses match her question?</p>
+      <form id="sign-practice"><fieldset class="response options"><legend class="sr">Choose a pair of hypotheses</legend>
+      <label class="opt"><input type="radio" name="pair" value="0"> H₀: β ≤ 0, H₁: β &gt; 0</label>
+      <label class="opt"><input type="radio" name="pair" value="1"> H₀: β ≥ 0, H₁: β &lt; 0</label>
+      <label class="opt"><input type="radio" name="pair" value="2"> H₀: β &gt; 0, H₁: β &lt; 0</label>
+      <label class="opt"><input type="radio" name="pair" value="3"> H₀: β = 0, H₁: β ≠ 0</label>
+      </fieldset><div class="actions"><button class="btn main" type="submit">Check answer</button></div><div class="feedback" id="sign-verdict" role="status"></div></form>
+      <details id="sign-solution"><summary>Worked solution</summary><p>A fall means a negative change. H₁ is β &lt; 0. H₀ is β ≥ 0, which includes both no change and an increase. This is a left-tailed test. Had β been defined as the amount of electricity <em>saved</em>, a saving would be positive and the direction would reverse.</p></details>
+      <div class="written"><h3>How large a fall?</h3><p>A clinic defines Δ as the new mean waiting time minus the old mean. Its planned claim is that waiting times fell by more than two minutes. The estimated change is −4 minutes, with SE 1.5. Write both hypotheses, test at 5% using a one-sided normal cutoff of 1.645, and explain whether testing against zero answers the same question.</p>
+      <details><summary>Work through the two benchmarks</summary><p>For a fall exceeding two minutes, H₀: Δ ≥ −2 and H₁: Δ &lt; −2. At the boundary, the statistic is (−4 + 2) / 1.5 ≈ −1.33. It does not cross −1.645. Using zero gives −4 / 1.5 ≈ −2.67, which does cross the cutoff. The data support a fall, but leave open whether it exceeded two minutes.</p></details></div></section>
+      <nav class="step-nav" aria-label="Related lessons"><a href="../lessons/index.html#step-1" class="btn">Confidence intervals</a><a href="../lessons/index.html#step-4" class="btn end">Test a benchmark →</a></nav>
+    </article></div></main><footer><div class="wrap foot"><span>ECON 3334 · Introduction to Econometrics</span><span class="foot-links"><a href="../../index.html">Course home ↑</a></span></div></footer><script defer src="../../study/hypotheses.js"></script></body></html>
